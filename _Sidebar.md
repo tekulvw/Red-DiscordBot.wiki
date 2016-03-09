@@ -1,1 +1,11 @@
 * [Home](home)
+* Cogs
+  * [Botinfo](botinfo)
+  * [Emotes](emotes)
+  * [Karma](karma)
+  * [LastFM](lastfm)
+  * [Mention Tracker](mentiontracker)
+  * [Quotes](quotes)
+  * [RSS](rss)
+  * [Runescape](runescape)
+  * [Tickets](tickets)
