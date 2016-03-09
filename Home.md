@@ -1,30 +1,16 @@
-# Red - A fully customizable Discord bot
-### FUN / ADMIN / MUSIC*
+# Squid, a fork of [Red-DiscordBot](https://github.com/Twentysix26/Red-DiscordBot)
 
-_*now with queues!_  <br><br>  
+For technical support for the bot see the Red-DiscordBot wiki. This wiki list the focus on the module's/cogs specially made for this bot.
 
-A general wiki for [installation](https://github.com/Twentysix26/Red-DiscordBot/wiki#installation), [issues](https://github.com/Twentysix26/Red-DiscordBot/wiki#common-issues) and [guides](https://github.com/Twentysix26/Red-DiscordBot/wiki#how-to-use) about Red  
-For announcements, help and general chat, [join the official server](https://discord.gg/0k4npTwMvTpv9wrh)!
-<br>
+The following cogs are designed for this bot:
+* Botinfo
+* Emotes
+* Karma
+* LastFM
+* Mention Tracker
+* Quotes
+* RSS
+* Runescape
+* Tickets
 
-## Installation
 
-### Windows
-
-* [Windows Requirements](https://github.com/Twentysix26/Red-DiscordBot/wiki/Requirements) (**do this first!**)
-
-* [Installing Red](https://github.com/Twentysix26/Red-DiscordBot/wiki/Installing-with-git)
-
-###Linux
-
-* [How to install on Linux, general steps](https://github.com/Twentysix26/Red-DiscordBot/wiki/Installing-on-Linux)
-
-## How to use
-
-* [Some general tips](https://github.com/Twentysix26/Red-DiscordBot/wiki/General-tips)
-
-* [Command list](https://github.com/Twentysix26/Red-DiscordBot/wiki/Red-V2-Commands) (Work in progress!)
-
-## Common issues  
-For installation and general issues:
-* [Troubleshooting](https://github.com/Twentysix26/Red-DiscordBot/wiki/Troubleshooting)
